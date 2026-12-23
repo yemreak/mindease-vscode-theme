@@ -1,6 +1,6 @@
 # 🌱 MindEase for VSCode: Crafted with Neurodesign, Built for You
 
-> **[optionOS](https://optionos.app/)** — Stay in flow. Your agent gets it the first time. <!-- optionos -->
+> **[optionOS](https://optionos.app/)** — Your agent works. You stay in flow. <!-- optionos -->
 
 <!-- https://marketplace.visualstudio.com/manage/publishers/yemreak -->
 
